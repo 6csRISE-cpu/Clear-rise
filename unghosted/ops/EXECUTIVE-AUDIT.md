@@ -5,7 +5,7 @@
 ## The bottom line
 
 - **What we have:** a finished product line, a live website on hosting that allows selling, products loaded in Payhip, and a complete email system built in MailerLite (switched off).
-- **What's missing:** nothing has been tested with real money, there's no business email address, and the store ↔ email connection doesn't exist yet.
+- **What's missing:** nothing has been tested with real money, the new business email (unghostedhq@gmail.com) isn't configured yet, and the store ↔ email connection doesn't exist yet.
 - **Shortest route to first revenue:** 7 steps, about **1.5 hours of your time**, then partner outreach. No spending required (§3).
 - **Actual results to date:** 0 sales, $0 revenue, $0 spent.
 
@@ -27,7 +27,7 @@
 | MailerLite: 5 lists + 5 automations (26 emails) | 🟡 COMPLETE BUT UNTESTED | Verified today: all 5 exist and are **off**, 0 sent |
 | Free-guide button → Payhip | 🟡 COMPLETE BUT UNTESTED | Button points to your Payhip link (verified on the live site); download not tested |
 | Ghost Club join link | 🟡 UNVERIFIED | The URL looks like the member-area page, not the public join page |
-| **Business email address** | 🔴 NOT YET IMPLEMENTED | None exists. MailerLite's only sender is your personal email, so emails can't launch until this exists |
+| **Business email address** | 🟡 CREATED, NOT YET CONFIGURED | **unghostedhq@gmail.com** (Dec 2). Added to MailerLite as an unverified sender; the rest of the configuration is in `ops/EMAIL-SETUP.md` |
 | Payhip → MailerLite connection | 🔴 INCOMPLETE | Owner step in Payhip; without it, no buyer gets any email |
 | Coupons UPGRADE27 / PRO67 / TEST100 | 🔴 INCOMPLETE | Not confirmed created; the emails mention the first two |
 | Payhip abandoned-cart email + affiliate program | 🔴 INCOMPLETE | Owner toggles in Payhip |
@@ -60,7 +60,7 @@
 
 | # | Step | Who | Time | Cost | Unblocks |
 |---|---|---|---|---|---|
-| 1 | Create a free business Gmail (e.g. unghostedhq@gmail.com) | You | 5 min | $0 | Email sender, Payhip/PayPal contact, keeps your home email private |
+| 1 | ✅ Business Gmail created: unghostedhq@gmail.com (Dec 2). Remaining configuration: `ops/EMAIL-SETUP.md` §8 | You | Done | $0 | Email sender, Payhip/PayPal contact, keeps your home email private |
 | 2 | I add it to MailerLite as sender; you click the verification email; I switch all 26 emails | Me + you | 2 min yours | $0 | Email launch |
 | 3 | Payhip: create coupons `TEST100` (100% off, 10 uses), `UPGRADE27`, `PRO67`; set store support email to the Gmail; check the Ghost Club link in a private window | You | 15 min | $0 | Testing + upgrade path |
 | 4 | Payhip → Settings → Integrations → MailerLite: connect; route each product to its "Unghosted - …" list | You | 10 min | $0 | Buyers get onboarding emails |

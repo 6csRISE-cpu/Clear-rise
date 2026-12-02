@@ -4,7 +4,7 @@ Everything that *can* be built without your identity, money or signature is alre
 
 When you finish a step, paste the link or ID it produces into a message to Claude (or into `site/config.js` yourself), and the rest is wired up for you.
 
-> Use one email address for every account below (ideally a new one just for the business). Turn on two-factor login wherever it's offered.
+> **Official business email: unghostedhq@gmail.com** (free Gmail, created Dec 2, 2026). Use it for every customer-facing account below; see `ops/EMAIL-SETUP.md`. Turn on two-factor login wherever it's offered.
 
 ---
 
@@ -18,7 +18,7 @@ When you finish a step, paste the link or ID it produces into a message to Claud
 ## Step 2 — Payments: Payhip + Stripe/PayPal · 45 min · $0/month
 1. Sign up at **payhip.com** (Free plan: 5% per sale, no monthly fee).
 2. **Settings → Payment** → connect **Stripe** and/or **PayPal**. *This is the identity/bank verification step only you can do.*
-3. **Settings → Account** → store name **Unghosted**, support email = your own inbox for now (switch to `support@unghostedhq.com` once the domain exists).
+3. **Settings → Account** → store name **Unghosted**, support email = **unghostedhq@gmail.com**.
 4. Create these products. Copy each description from `ops/PAYHIP-LISTINGS.md` and upload the files from `products/dist/pkg/`:
 
 | Product | Type | Price | Upload |

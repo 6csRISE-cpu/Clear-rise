@@ -1,5 +1,7 @@
 # Unghosted: Revenue Recovery for Home-Service Businesses
 
+**Business email:** unghostedhq@gmail.com · **Website:** https://unghostedhq.netlify.app
+
 **What it is:** a digital-product business that sells ready-to-send follow-up texts, emails and phone scripts, plus a tracker, to **home-service businesses** (HVAC, plumbing, electrical, cleaning, lawn care, pest control, roofing and more). **Promise:** *Stop losing jobs because you didn't follow up.* **Pricing:** Kit $27 (easy first buy) → **System $67 (primary product)** → Pro $127 (teams); Ghost Club $19/mo offered after purchase. **Acquisition:** partner-led (consultants, contractor bookkeepers, agencies, VAs), SEO in the background. **Compliance:** every template labeled by message type; *The Texting Rules* awaits attorney review before launch.
 
 **Status:** see [`ops/EXECUTIVE-AUDIT.md`](ops/EXECUTIVE-AUDIT.md) (Dec 2, 2026) for the audit and the shortest route to revenue. Site live at https://unghostedhq.netlify.app; not yet selling. Full review: [`REVIEW-SUMMARY.md`](REVIEW-SUMMARY.md). It's waiting on the owner account steps in [`ops/OWNER-SETUP.md`](ops/OWNER-SETUP.md) (about 2 hours). See [`ops/LAUNCH-CHECKLIST.md`](ops/LAUNCH-CHECKLIST.md) for exactly what's verified.
@@ -21,7 +23,7 @@
 | Ghost Club | $19/mo or $159/yr | Recurring: new seasonal campaigns monthly |
 
 ## Stack (≈ $1/month fixed)
-Cloudflare (domain, hosting, email forwarding, analytics) · Payhip (checkout, delivery, VAT, upsells, coupons, affiliates, abandoned cart, memberships) · Stripe/PayPal · MailerLite (email automations) · Zapier free (routing) · Tally (support + feedback forms, **live**).
+**Current stack:** Netlify Free (hosting) · Gmail unghostedhq@gmail.com (business email, $0) · GitHub (source) · Payhip (checkout, delivery, VAT, upsells, coupons, affiliates, abandoned cart, memberships) · PayPal · MailerLite free (email automations) · Tally (support + feedback forms, **live**).
 
 ## Folder map
 | Path | What |

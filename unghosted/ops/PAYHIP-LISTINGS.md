@@ -38,7 +38,7 @@ A ready-to-use follow-up kit for home-service businesses.
 
 **Formats:** PDF guide, editable Word file, XLSX tracker, CSV.
 **Set up in:** about 15 minutes.
-**Guarantee:** 30-day money-back. Just email us.
+**Guarantee:** 30-day money-back. Just email unghostedhq@gmail.com.
 
 Upgrade within 30 days and your $27 comes off the full System.
 

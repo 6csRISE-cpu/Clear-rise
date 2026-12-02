@@ -1,5 +1,12 @@
 # Support Replies (copy, paste, personalize the first line)
 
+> Send every reply from **unghostedhq@gmail.com** (never a personal address), ending with this signature:
+> ```
+> [First name] | Unghosted
+> Follow-up templates for home-service businesses
+> unghostedhq.netlify.app · unghostedhq@gmail.com
+> ```
+
 **Can't find download**
 > Hi {name}, sorry about that! Here's a fresh link to your files: {Payhip library link}. The PDF is the place to start. If the link gives you any trouble, reply and I'll email the files directly.
 

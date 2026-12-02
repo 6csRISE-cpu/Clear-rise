@@ -43,7 +43,7 @@
 | **G1** | Affiliate attribution | Create a test affiliate (test inbox 2) → open their link in a private window → buy the Kit with a real card | Payhip records a 30% commission to the affiliate; then refund and confirm the commission reverses | | |
 | G2 | Attribution across products | Click an affiliate link to the *free guide*, then buy the Kit in the same session | Note whether Payhip credits the affiliate (decides which link partners should share) | | |
 | **H1** | Support form | Submit https://tally.so/r/db9DvD | Owner gets the Tally notification email within minutes | | |
-| H2 | Support email | Email `support@` (once the domain exists) or the store support address | Arrives in owner inbox; reply goes out from the right address | | |
+| H2 | Support email | Email unghostedhq@gmail.com from an outside address | Arrives in the business inbox; reply goes out from unghostedhq@gmail.com with the signature | | |
 | H3 | Response time | Owner replies using `ops/SUPPORT-MACROS.md` | Reply within 2 business days (the promise on the site) | | |
 | **I1** | Partner application | Submit https://tally.so/r/KpVJZX | Owner notified; review copy coupon + affiliate link sent within 2 business days | | |
 | **J1** | Feedback survey | Open https://tally.so/r/Yj4Mkz?email=test@example.com | Form loads; hidden email captured on submit | | |

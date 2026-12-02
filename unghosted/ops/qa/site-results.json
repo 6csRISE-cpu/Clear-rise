@@ -1,6 +1,6 @@
 {
- "ran": "2026-12-02T02:28:15.107Z",
- "total": 269,
+ "ran": "2026-12-02T06:34:56.655Z",
+ "total": 278,
  "failed": 0,
  "results": [
   {
@@ -1339,9 +1339,54 @@
    "detail": "[{\"l\":\"free\",\"href\":\"https://payhip.com/b/TEST-free\"},{\"l\":\"starter\",\"href\":\"https://payhip.com/b/TEST-starter\"},{\"l\":\"system\",\"href\":\"https://payhip.com/b/TEST-system\"},{\"l\":\"pro\",\"href\":\"https://payhip.com/b/TEST-pro\"},{\"l\":\"free\",\"href\":\"https://payhip.com/b/TEST-free\"}]"
   },
   {
-   "name": "support page: contact links go to the live support form",
+   "name": "support.html: contact links show unghostedhq@gmail.com",
    "pass": true,
-   "detail": "[\"https://tally.so/r/db9DvD\"]"
+   "detail": "[{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"}]"
+  },
+  {
+   "name": "support.html: support form still offered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "legal/privacy.html: contact links show unghostedhq@gmail.com",
+   "pass": true,
+   "detail": "[{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"},{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"}]"
+  },
+  {
+   "name": "legal/privacy.html: support form still offered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "legal/terms.html: contact links show unghostedhq@gmail.com",
+   "pass": true,
+   "detail": "[{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"}]"
+  },
+  {
+   "name": "legal/terms.html: support form still offered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "legal/refunds.html: contact links show unghostedhq@gmail.com",
+   "pass": true,
+   "detail": "[{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"},{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"}]"
+  },
+  {
+   "name": "legal/refunds.html: support form still offered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "legal/affiliates.html: contact links show unghostedhq@gmail.com",
+   "pass": true,
+   "detail": "[{\"href\":\"mailto:unghostedhq@gmail.com\",\"text\":\"unghostedhq@gmail.com\"}]"
+  },
+  {
+   "name": "legal/affiliates.html: support form still offered",
+   "pass": true,
+   "detail": ""
   },
   {
    "name": "partners page: apply button goes to the live partner form",

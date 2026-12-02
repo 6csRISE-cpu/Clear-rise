@@ -69,10 +69,18 @@ const wired = await pg.evaluate(() => [...document.querySelectorAll('[data-link]
 ok('with selling switched on, buy buttons wire to their Payhip links', wired.every(x => x.href === `https://payhip.com/b/TEST-${x.l}`), JSON.stringify(wired));
 await pg.close();
 
-pg = await ctx.newPage(); await pg.goto(pathToFileURL(join(site, 'support.html')).href);
-const mail = await pg.evaluate(() => [...document.querySelectorAll('[data-mail]')].map(a => a.getAttribute('href')));
-ok('support page: contact links go to the live support form', mail.length > 0 && mail.every(h => h === 'https://tally.so/r/db9DvD'), JSON.stringify(mail));
-await pg.close();
+// Contact links: with supportEmail set, every [data-mail] is a mailto to it, and each page still offers the support form
+const supportEmail = cfgLinks.supportEmail || '';
+for (const page of ['support.html', 'legal/privacy.html', 'legal/terms.html', 'legal/refunds.html', 'legal/affiliates.html']) {
+  pg = await ctx.newPage(); await pg.goto(pathToFileURL(join(site, page)).href);
+  const r = await pg.evaluate(() => ({
+    mail: [...document.querySelectorAll('[data-mail]')].map(a => ({ href: a.getAttribute('href'), text: a.textContent })),
+    form: [...document.querySelectorAll('a')].some(a => a.getAttribute('href') === 'https://tally.so/r/db9DvD') }));
+  if (supportEmail) ok(`${page}: contact links show ${supportEmail}`, r.mail.length > 0 && r.mail.every(m => m.href === 'mailto:' + supportEmail && m.text === supportEmail), JSON.stringify(r.mail));
+  else ok(`${page}: contact links go to the live support form`, r.mail.length > 0 && r.mail.every(m => m.href === 'https://tally.so/r/db9DvD'), JSON.stringify(r.mail));
+  ok(`${page}: support form still offered`, r.form);
+  await pg.close();
+}
 pg = await ctx.newPage(); await pg.goto(pathToFileURL(join(site, 'partners.html')).href);
 const apply = await pg.evaluate(() => [...document.querySelectorAll('a')].some(a => a.href === 'https://tally.so/r/KpVJZX'));
 ok('partners page: apply button goes to the live partner form', apply);

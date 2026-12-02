@@ -5,7 +5,7 @@ slug: support
 ---
 # Support & FAQ
 
-Most questions are answered below. If yours isn't, <a data-link="support" data-soon="email us">contact support</a> or email <a data-mail></a>. We reply within 2 business days.
+Most questions are answered below. If yours isn't, <a data-link="support" data-soon="email us">contact support</a> or email <a data-mail data-noform></a>. We reply within 2 business days.
 
 ## Downloads & access
 **I didn't get my download email.** Check spam/promotions first. Your download link is also on the confirmation page after checkout and in your Payhip receipt. Still missing? Email us from the address you bought with and we'll resend it.

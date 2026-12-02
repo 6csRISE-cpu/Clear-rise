@@ -11,7 +11,7 @@
 | Business Gmail created | ✅ Done by owner | Address provided Dec 2, 2026 |
 | Added as a **sender** in MailerLite | 🟡 **Unverified.** MailerLite emailed a verification link to the business inbox | MailerLite sender list: `unghostedhq@gmail.com`, verified = false. Done just before the approval rule arrived. It changes nothing customers see. It can be removed on request |
 | Repo documentation updated | ✅ | This file plus `OWNER-SETUP.md`, `MAILERLITE-SETUP.md`, `E2E-TEST-PLAN.md`, `PAYHIP-LISTINGS.md`, `SUPPORT-MACROS.md`, `EXECUTIVE-AUDIT.md` |
-| Live accounts, website, forms, emails | ⏸ **Unchanged**, waiting for approval | — |
+| Owner approved items 1–4 (Dec 2, 2026) | ✅ Forms, alerts and website done (below). ⏸ MailerLite switch waits for the sender verification click | Tally publish results; Netlify deploy `6b0fbc33d98498ab00099c0d` ready; live pages checked |
 
 ## 2. Every place the business email matters
 
@@ -43,15 +43,15 @@ Legend: 🔴 must fix before launch · 🟠 should fix · ⚪ optional (private,
 ### Customer support (Tally forms)
 | # | Location | Now | Change needed | Who | Approval |
 |---|---|---|---|---|---|
-| T1 | 🔴 Support form intro link | Points to **unghosted.vercel.app/support.html**, the Vercel project that was deleted | Change to https://unghostedhq.netlify.app/support.html and publish the form | Claude | **Approval** |
-| T2 | 🔴 Partner form "Read the Partner & Affiliate Terms" link | Points to **unghostedhq.vercel.app/legal/affiliates.html** (old address). Partners tick "I agree" to terms they can't open | Change to https://unghostedhq.netlify.app/legal/affiliates.html and publish | Claude | **Approval** |
-| T3 | 🔴 Support request alerts | All 3 forms show default settings: likely **no email alert** when someone asks for help. On Tally's free plan, alerts go to the Tally login email; changing the recipient needs Tally Pro ([Tally: self email notifications](https://tally.so/help/self-email-notifications)) | $0 fix: change the Tally login email to the business Gmail, then turn on **Self email notifications** on the support and partner forms | Owner (login), then Claude or owner (toggle) | **Approval** |
+| T1 | ✅ **Fixed and published Dec 2** · Support form intro link | Points to **unghosted.vercel.app/support.html**, the Vercel project that was deleted | Change to https://unghostedhq.netlify.app/support.html and publish the form | Claude | **Approval** |
+| T2 | ✅ **Fixed and published Dec 2** · Partner form "Read the Partner & Affiliate Terms" link | Points to **unghostedhq.vercel.app/legal/affiliates.html** (old address). Partners tick "I agree" to terms they can't open | Change to https://unghostedhq.netlify.app/legal/affiliates.html and publish | Claude | **Approval** |
+| T3 | 🟡 **Alerts turned ON Dec 2** for the support and partner forms (Tally now reports `hasSelfEmailNotifications: true`; it was off). They go to the Tally login email until you change it · Support request alerts | All 3 forms show default settings: likely **no email alert** when someone asks for help. On Tally's free plan, alerts go to the Tally login email; changing the recipient needs Tally Pro ([Tally: self email notifications](https://tally.so/help/self-email-notifications)) | $0 fix: change the Tally login email to the business Gmail, then turn on **Self email notifications** on the support and partner forms | Owner (login), then Claude or owner (toggle) | **Approval** |
 | T4 | Feedback form thank-you ("just reply to any Unghosted email") | OK | None. Works once M3 is done | — | — |
 
 ### Website
 | # | Location | Now | Change needed | Who | Approval |
 |---|---|---|---|---|---|
-| W1 | 🟠 Contact links on Support, Privacy, Terms, Refunds and Partner Terms pages (`supportEmail` in `site/config.js`) | Go to the support form | Option A (one-line change): show the email instead of the form. **Option B (recommended):** show both, with the form as primary and the email as a backup. Privacy requests by email are standard | Claude | **Approval** to publish |
+| W1 | ✅ **Live Dec 2 (Option B):** pages show unghostedhq@gmail.com plus "or use our support form"; 278/278 site checks; live pages verified · Contact links on Support, Privacy, Terms, Refunds and Partner Terms pages (`supportEmail` in `site/config.js`) | Go to the support form | Option A (one-line change): show the email instead of the form. **Option B (recommended):** show both, with the form as primary and the email as a backup. Privacy requests by email are standard | Claude | **Approval** to publish |
 | W2 | Website footer | No contact email | Add with W1 if you want it | Claude | **Approval** |
 
 ### Product files, outreach and operations
@@ -112,10 +112,10 @@ Stop losing jobs because you didn't follow up.
 - [ ] During the $27 test purchase, check what email the PayPal receipt shows; fix it if it's personal (P2)
 
 **Claude, after your "yes" (about 15 minutes):**
-- [ ] Switch the MailerLite default sender and all 26 emails' from/reply-to, then verify each (M2, M3)
+- [ ] Switch the MailerLite default sender and all 26 emails' from/reply-to, then verify each (M2, M3). **Approved; blocked until the sender is verified** (still unverified at last check, Dec 2)
 - [ ] Check the email footer after your company-setting change; fix it in the emails if needed (M4)
-- [ ] Fix the two broken Tally links and publish the forms (T1, T2)
-- [ ] Turn on support-form email alerts (T3)
-- [ ] Website contact links, Option B, then test and deploy (W1)
+- [x] Fix the two broken Tally links and publish the forms (T1, T2)
+- [x] Turn on support-form email alerts (T3)
+- [x] Website contact links, Option B, then test and deploy (W1)
 - [ ] Gmail connector test: search for the MailerLite email and create one test draft (§5)
 - [ ] E2E tests A3 (reply-to works) and H1/H2 (support reaches the business inbox)

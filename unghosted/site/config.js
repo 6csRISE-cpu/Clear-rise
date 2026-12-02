@@ -3,8 +3,8 @@
  * Paste each link from Payhip after creating the product. Empty links show "Opening soon".
  */
 window.UNGHOSTED = {
-  // Paid buttons stay "Opening soon" until this is true. Turn on ONLY after hosting with clear
-  // commercial-use terms is in place (Vercel Hobby is non-commercial) and the E2E tests pass.
+  // Paid buttons stay "Opening soon" until this is true. Turn on ONLY after the E2E tests pass
+  // and the owner approves (hosting: Netlify Free, commercial use allowed).
   sellingEnabled: false,
   links: {
     free:    "https://payhip.com/b/9QTX8",  // Payhip $0 product: "5 Texts That Win Back Missed Calls" (added Nov 23, 2026)
@@ -19,7 +19,7 @@ window.UNGHOSTED = {
     partnerLicense: "", // Payhip Partner License product ($297)
     feedback: "https://tally.so/r/Yj4Mkz" // Tally feedback survey (live), used in email E
   },
-  supportEmail: "",  // e.g. "support@unghostedhq.com" once the domain + email forwarding exist; empty = links go to the support form
+  supportEmail: "unghostedhq@gmail.com",  // official business email (Dec 2, 2026). Contact links show it, plus the support form as an alternative; empty = form only
   legalName: "Clear Rise",
   mailingAddress: "113 E Cornhill, Cameron, MO 64429",
   governingState: "Missouri",
@@ -38,7 +38,15 @@ window.UNGHOSTED = {
     });
     document.querySelectorAll("[data-cfg]").forEach(function (el) { el.textContent = c[el.dataset.cfg] || ""; });
     document.querySelectorAll("[data-mail]").forEach(function (a) {
-      if (c.supportEmail) { a.href = "mailto:" + c.supportEmail; a.textContent = c.supportEmail; }
+      if (c.supportEmail) {
+        a.href = "mailto:" + c.supportEmail; a.textContent = c.supportEmail;
+        // Also offer the support form, unless the sentence already links to it (data-noform)
+        if (!a.hasAttribute("data-noform") && c.links.support) {
+          const f = document.createElement("a"); f.href = c.links.support; f.textContent = "our support form";
+          f.target = "_blank"; f.rel = "noopener"; f.setAttribute("data-form-alt", "");
+          a.after(" (or use ", f, ")");
+        }
+      }
       else { a.href = c.links.support; a.textContent = "our support form"; a.target = "_blank"; a.rel = "noopener"; }
     });
     document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });

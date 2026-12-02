@@ -1,5 +1,7 @@
 # Unghosted Launch Readiness Checklist (v3)
 
+> **Current status lives in [`EXECUTIVE-AUDIT.md`](EXECUTIVE-AUDIT.md) (Dec 2, 2026).** Sections E and G below predate the Payhip, PayPal and MailerLite setup.
+
 *Audit date: November 22, 2026. Legend: ✅ done **and verified** (evidence given) · 🟡 built but **not verified** · 🔴 not started / blocked · 👤 owner-only.*
 
 **Bottom line:** the product, website and compliance material are built, and automated checks pass. The business **cannot take a payment yet**, and nothing about checkout, email delivery, renewals or refunds has been tested, because those accounts don't exist yet. Nothing below is marked done without evidence.

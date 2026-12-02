@@ -1,5 +1,7 @@
 # Unghosted: Review Summary (v3)
 
+> **Superseded Dec 2, 2026 by [`ops/EXECUTIVE-AUDIT.md`](ops/EXECUTIVE-AUDIT.md).** Parts of this page (hosting, payment and email accounts) are out of date.
+
 *Updated November 22, 2026. Repo `6csRISE-cpu/Clear-rise`, branch `claude/autonomous-digital-business-qdjpdr`, folder `unghosted/`. The detailed, evidence-backed checklist is `ops/LAUNCH-CHECKLIST.md`.*
 
 **Status:** built, with a non-selling preview at https://unghostedhq.netlify.app. **Not ready to take money:** hosting terms, payment accounts, attorney review, email setup and the end-to-end tests are still open. Actual results so far: **0 sales, $0 revenue, $0 spent.**

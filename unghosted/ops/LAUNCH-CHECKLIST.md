@@ -13,7 +13,7 @@
 | 1 | **Hosting with clear commercial-use terms** | 👤 | ✅ Resolved Nov 23, 2026 | Netlify Free (Netlify states commercial projects are allowed), project `unghostedhq` in the owner's Netlify team; site https://unghostedhq.netlify.app. Evidence: Netlify API shows team plan "Free", owner role "Owner", production public (login required only for non-production previews) |
 | 2 | **Payment accounts:** Payhip + Stripe and/or PayPal in your name | 👤 | 🟡 **Owner-reported done (Nov 23, 2026): Payhip + PayPal.** Not yet verified by a test purchase | Create the 6 products from `ops/PAYHIP-LISTINGS.md`, send the product links, then run test B1 |
 | 3 | **Attorney review** of *The Texting Rules* and template labels | 👤 | 🔴 | Send `ops/COMPLIANCE-REVIEW-PACKET.md`; get a flat-fee quote |
-| 4 | **Email platform:** MailerLite account + Payhip connection + automations loaded | 👤 (account) | 🔴 | `ops/OWNER-SETUP.md` Step 3. Sequences are written, not loaded |
+| 4 | **Email platform:** MailerLite account + Payhip connection + automations loaded | 👤 (Payhip link) | 🟡 Built Dec 2, 2026: 5 groups + 5 automations (26 emails) in the owner's MailerLite, **all OFF** | See `ops/MAILERLITE-SETUP.md`. Remaining: company address in MailerLite, Payhip→MailerLite connection, then tests A1–A6 |
 | 5 | **Legal details:** legal name/entity, mailing address, state | 👤 | ✅ Filled Nov 23, 2026: Clear Rise · 113 E Cornhill, Cameron, MO 64429 · Missouri | Site check "no unfilled legal placeholders" passes on every page. Same address goes in MailerLite → Company settings |
 | 6 | **End-to-end journey test** (30 tests) on live accounts | 👤 + Claude | 🔴 Blocked by 2 and 4 | `ops/E2E-TEST-PLAN.md` |
 | 7 | **Domain** in your name (optional but recommended) | 👤 | 🔴 | e.g. unghostedhq.com (~$12/yr); availability checked Nov 22, 2026 |
@@ -29,7 +29,7 @@
 | 1. Website visit | ✅ Live on Netlify | https://unghostedhq.netlify.app: Netlify deploy 6b04cba4223535dfec595aea "ready", published to production Nov 23, 2026. HTTP 200 verified for home, all legal pages, support, partners, guides, sitemap, share image; security headers present. Automated: 269/269 site checks (`ops/qa/site-results.json`) |
 | 2. Free-guide download | 🟡 Linked, not yet tested | Payhip product created by owner: https://payhip.com/b/9QTX8 (Nov 23, 2026). Site buttons point to it (site check "button 'free' points at configured link"). Payhip page not opened from this environment (network blocks payhip.com). **Needs test A1/A2** |
 | 3. Email capture | 🔴 | Needs Payhip + MailerLite (test A1, A3) |
-| 4. Welcome sequence | 🔴 | Written in `marketing/emails/email-sequences.md`, not loaded (test A4–A6) |
+| 4. Welcome sequence | 🟡 Built, not tested | Automation "A · Free guide welcome series" (7 emails) exists in MailerLite, switched off (`ops/MAILERLITE-SETUP.md`). Needs Payhip→MailerLite connection, then tests A3–A6 |
 | 5. Product purchase | 🟡 Product created, not tested | Ghost-Proof Kit: https://payhip.com/b/6D8Lo · Unghosted System: https://payhip.com/b/Sj7qd · Pro Bundle: https://payhip.com/b/7Dl5m (owner, Nov 23, 2026). Saved in `site/config.js`; button intentionally **off** (`sellingEnabled: false`) until hosting with commercial terms + tests B1–B5 pass |
 | 6. Payment confirmation | 🔴 | Test B1 |
 | 7. Product delivery | 🟡 Files verified, delivery not | Every ZIP has exactly the right files: 63/63 package checks. Payhip delivery is untested (B2, D1) |
